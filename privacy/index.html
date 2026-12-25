@@ -317,7 +317,7 @@
   <div class="page-hero">
     <p class="page-eyebrow">Legal</p>
     <h1 class="page-title">Privacy Policy</h1>
-    <p class="page-meta">Last updated: April 16, 2026 · Kray Kray Studios</p>
+    <p class="page-meta">Last updated: December 24, 2026 · Unit 17</p>
   </div>
 
   <!-- CONTENT -->
@@ -325,162 +325,100 @@
 
     <!-- TL;DR Summary -->
     <div class="summary-card">
-      <p><strong>The short version:</strong> ThreatPulse does not collect, sell, or share your personal data. Your vendor stack and preferences are stored locally on your device. The app makes API calls to public government databases and an AI provider to deliver threat intelligence. No account required. No tracking.</p>
+      <p><strong>The short version:</strong> No account, no ads and no tracking. Your list and your versions stay on your phone. The app looks up public security records, and only sends anything to an AI service when you ask it to write for you.</p>
     </div>
 
-    <!-- 1. Overview -->
     <div class="policy-section">
       <p class="section-number">01</p>
       <h2 class="section-title">Overview</h2>
-      <p>ThreatPulse ("the app") is developed and operated by Kray Kray Studios, based in Ottawa, Canada. This Privacy Policy describes how ThreatPulse handles information when you use our iOS application.</p>
-      <p>We are committed to protecting your privacy. ThreatPulse is designed with a privacy-first approach — your data stays on your device, and we do not build profiles, run analytics, or sell data to third parties.</p>
+      <p>ThreatPulse is made by Unit 17 in Ottawa, Canada. This policy covers the ThreatPulse app for iPhone, version 2.0 and later.</p>
+      <p>There is no account, no advertising, no analytics and no tracking.</p>
     </div>
 
-    <!-- 2. Data We Collect -->
     <div class="policy-section">
       <p class="section-number">02</p>
-      <h2 class="section-title">Data We Collect</h2>
-      <p>ThreatPulse collects minimal data. The table below summarizes what is stored and where.</p>
-
+      <h2 class="section-title">What stays on your phone</h2>
       <table class="data-table">
-        <thead>
-          <tr>
-            <th>DATA TYPE</th>
-            <th>WHERE STORED</th>
-            <th>SHARED?</th>
-          </tr>
-        </thead>
+        <thead><tr><th>WHAT</th><th>WHERE</th><th>SENT TO US?</th></tr></thead>
         <tbody>
-          <tr>
-            <td>Your first name (optional, for personalized greeting)</td>
-            <td>On-device only (UserDefaults)</td>
-            <td><span class="tag none">Never</span></td>
-          </tr>
-          <tr>
-            <td>Your vendor stack selections</td>
-            <td>On-device only (UserDefaults)</td>
-            <td><span class="tag none">Never</span></td>
-          </tr>
-          <tr>
-            <td>CVEs marked as confirmed patched</td>
-            <td>On-device only (UserDefaults)</td>
-            <td><span class="tag none">Never</span></td>
-          </tr>
-          <tr>
-            <td>Bookmarked news articles</td>
-            <td>On-device only (UserDefaults)</td>
-            <td><span class="tag none">Never</span></td>
-          </tr>
-          <tr>
-            <td>Daily threat score history</td>
-            <td>On-device only (UserDefaults)</td>
-            <td><span class="tag none">Never</span></td>
-          </tr>
-          <tr>
-            <td>Intel AI chat messages</td>
-            <td>Sent to Groq API for processing, not stored</td>
-            <td><span class="tag">See §4</span></td>
-          </tr>
+          <tr><td>The vendors you choose</td><td>On your phone</td><td><span class="tag none">Never</span></td></tr>
+          <tr><td>The products and versions you say you run</td><td>On your phone</td><td><span class="tag none">Never</span></td></tr>
+          <tr><td>Threats you mark as handled</td><td>On your phone</td><td><span class="tag none">Never</span></td></tr>
+          <tr><td>Saved news stories</td><td>On your phone</td><td><span class="tag none">Never</span></td></tr>
+          <tr><td>Your company name and logo, for reports</td><td>On your phone</td><td><span class="tag none">Never</span></td></tr>
+          <tr><td>The client name on a report</td><td>Only while the app is open</td><td><span class="tag none">Never</span></td></tr>
         </tbody>
       </table>
-
-      <p>We do not collect your email address, phone number, location, device identifiers, or any other personally identifiable information.</p>
     </div>
 
-    <!-- 3. Third-Party APIs -->
     <div class="policy-section">
       <p class="section-number">03</p>
-      <h2 class="section-title">Third-Party Data Sources</h2>
-      <p>ThreatPulse fetches threat intelligence from the following public APIs. These calls are made on your behalf to deliver the app's core functionality.</p>
-
+      <h2 class="section-title">What the app looks up</h2>
+      <p>To show you threats, the app asks these services for public information. Like any website, they can see the internet address a request comes from.</p>
       <table class="data-table">
-        <thead>
-          <tr>
-            <th>SERVICE</th>
-            <th>PURPOSE</th>
-            <th>DATA SENT</th>
-          </tr>
-        </thead>
+        <thead><tr><th>SERVICE</th><th>WHY</th><th>WHAT IS SENT</th></tr></thead>
         <tbody>
-          <tr>
-            <td>NIST National Vulnerability Database (NVD)</td>
-            <td>CVE data for your vendor stack</td>
-            <td>Vendor keyword search terms</td>
-          </tr>
-          <tr>
-            <td>CISA Known Exploited Vulnerabilities</td>
-            <td>Active exploitation alerts</td>
-            <td>None (public JSON feed)</td>
-          </tr>
-          <tr>
-            <td>RSS News Feeds (The Hacker News, Krebs, BleepingComputer, Dark Reading, others)</td>
-            <td>Cybersecurity news</td>
-            <td>None (public RSS feeds)</td>
-          </tr>
+          <tr><td>US National Vulnerability Database, through our relay</td><td>Security flaws for your vendors</td><td>Vendor search words and CVE numbers</td></tr>
+          <tr><td>CISA</td><td>The list of flaws under attack</td><td>Nothing about you</td></tr>
+          <tr><td>FIRST</td><td>How likely an attack is</td><td>CVE numbers</td></tr>
+          <tr><td>endoflife.date</td><td>When support ends for products</td><td>Nothing about you. The app downloads the same list for everyone</td></tr>
+          <tr><td>News sites</td><td>Headlines</td><td>Nothing about you</td></tr>
         </tbody>
       </table>
-
-      <p>NVD and CISA are operated by the U.S. federal government and are free public services. No personal data is transmitted to these services.</p>
+      <p>Our relay is a small service hosted on Cloudflare. It passes requests on so the app never has to carry a private key.</p>
     </div>
 
-    <!-- 4. AI Assistant -->
     <div class="policy-section">
       <p class="section-number">04</p>
-      <h2 class="section-title">Intel AI Assistant</h2>
-      <p>The Intel AI tab is powered by Groq, Inc., using the Llama 3.3 70B language model. When you send a message to the Intel AI assistant, your message is transmitted to Groq's API for processing and a response is returned to the app.</p>
-      <p>We recommend not including personal, confidential, or sensitive business information in your AI queries. Messages are processed by Groq in accordance with their privacy policy, available at <strong>groq.com</strong>.</p>
-      <p>ThreatPulse does not log, store, or review your Intel AI conversations. Chat history exists only in-app memory for the duration of your session and is not persisted between app launches.</p>
+      <h2 class="section-title">AI writing</h2>
+      <p>AI writing is optional and part of ThreatPulse Pro. Nothing is sent until you tap a button that asks for it.</p>
+      <p>When you do, the app sends public vulnerability records to Groq, Inc. through our relay. Messages and report summaries also include the names of the vendors you watch. Your versions, company name, client name and logo are never sent.</p>
+      <p>Groq handles requests under its own privacy policy, at groq.com. AI can make mistakes, so read what it writes before you send it.</p>
     </div>
 
-    <!-- 5. Subscriptions -->
     <div class="policy-section">
       <p class="section-number">05</p>
-      <h2 class="section-title">Subscriptions & Payments</h2>
-      <p>ThreatPulse Pro is available as an auto-renewing subscription managed entirely through Apple's App Store. All billing, payment processing, and subscription management is handled by Apple. Kray Kray Studios does not receive or store your payment information.</p>
-      <p>To manage or cancel your subscription, visit your Apple ID settings or the App Store subscriptions page.</p>
+      <h2 class="section-title">Alerts</h2>
+      <p>If you turn on alerts, your phone checks for new threats in the background and creates the notification itself. We do not run a push notification service and never receive a device token.</p>
     </div>
 
-    <!-- 6. Children -->
     <div class="policy-section">
       <p class="section-number">06</p>
-      <h2 class="section-title">Children's Privacy</h2>
-      <p>ThreatPulse is intended for use by security professionals and is not directed at children under the age of 13. We do not knowingly collect any information from children. If you believe a child has provided information through the app, please contact us and we will take appropriate action.</p>
+      <h2 class="section-title">Subscriptions</h2>
+      <p>Apple handles all payments. We never see your payment details. You can manage or cancel in your Apple account settings.</p>
     </div>
 
-    <!-- 7. Data Retention -->
     <div class="policy-section">
       <p class="section-number">07</p>
-      <h2 class="section-title">Data Retention & Deletion</h2>
-      <p>All data stored by ThreatPulse lives on your device in Apple's UserDefaults system. You can delete all app data at any time by uninstalling ThreatPulse from your device. This permanently removes your vendor stack, preferences, and all locally stored information.</p>
-      <p>Since we do not operate a server or account system, there is no remote data to delete.</p>
+      <h2 class="section-title">Children</h2>
+      <p>ThreatPulse is made for people who look after technology at work. It is not directed at children under 13, and we do not knowingly collect information from them.</p>
     </div>
 
-    <!-- 8. Changes -->
     <div class="policy-section">
       <p class="section-number">08</p>
-      <h2 class="section-title">Changes to This Policy</h2>
-      <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated date. We encourage you to review this policy periodically. Continued use of ThreatPulse after changes constitutes acceptance of the updated policy.</p>
+      <h2 class="section-title">Deleting your data</h2>
+      <p>Delete the app and everything it stored on your phone goes with it. We hold no account or profile for you.</p>
     </div>
 
-    <!-- 9. Contact -->
     <div class="policy-section">
       <p class="section-number">09</p>
-      <h2 class="section-title">Contact Us</h2>
-      <p>If you have any questions or concerns about this Privacy Policy or how ThreatPulse handles data, please reach out:</p>
-      <div class="contact-card">
-        <p style="margin-bottom: 8px; color: var(--text); font-weight: 400;">Kray Kray Studios</p>
-        <p style="margin-bottom: 4px;"><a href="mailto:support@kraykraystudios.com">support@kraykraystudios.com</a></p>
-        <p><a href="https://a1arjun24.github.io/threatpulse">a1arjun24.github.io/threatpulse</a></p>
-      </div>
+      <h2 class="section-title">Changes</h2>
+      <p>If this policy changes, the new version and its date will appear on this page.</p>
+    </div>
+
+    <div class="policy-section">
+      <p class="section-number">10</p>
+      <h2 class="section-title">Contact</h2>
+      <p>Unit 17, Ottawa, Canada</p>
+      <p><a style="color:inherit" href="mailto:unit17studio@gmail.com">unit17studio@gmail.com</a></p>
     </div>
 
   </div>
 
-  <!-- FOOTER -->
   <footer>
     <div>
       <div class="footer-brand">ThreatPulse</div>
-      <div class="footer-sub">by Kray Kray Studios · Ottawa, Canada</div>
+      <div class="footer-sub">by Unit 17 · Ottawa, Canada</div>
     </div>
     <div class="footer-links">
       <a href="../">Home</a>
